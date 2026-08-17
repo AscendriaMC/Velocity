@@ -19,6 +19,7 @@ package io.papermc.crumple.internal.encryption;
 
 import io.netty.buffer.ByteBuf;
 import io.papermc.crumple.BufferPreference;
+import io.papermc.crumple.encryption.BatchingCrumpleCipher;
 import io.papermc.crumple.encryption.CrumpleCipher;
 import io.papermc.crumple.encryption.CrumpleCipherFactory;
 import java.security.GeneralSecurityException;
@@ -28,7 +29,7 @@ import javax.crypto.SecretKey;
 /**
  * Implements AES-CFB8 encryption/decryption using a native library.
  */
-public class NativeCrumpleCipher implements CrumpleCipher {
+public class NativeCrumpleCipher implements BatchingCrumpleCipher {
 
   /**
    * Factory for the native cipher; only usable once its native library is loaded.
@@ -73,6 +74,12 @@ public class NativeCrumpleCipher implements CrumpleCipher {
       OpenSslCipherImpl.free(ctx);
     }
     disposed = true;
+  }
+
+  @Override
+  public long nativeHandle() {
+    ensureNotDisposed();
+    return ctx;
   }
 
   private void ensureNotDisposed() {

@@ -40,6 +40,7 @@ import com.velocitypowered.proxy.protocol.MinecraftPacket;
 import com.velocitypowered.proxy.protocol.ProtocolUtils;
 import com.velocitypowered.proxy.protocol.StateRegistry;
 import com.velocitypowered.proxy.protocol.VelocityConnectionEvent;
+import com.velocitypowered.proxy.protocol.netty.BatchingCipherEncoder;
 import com.velocitypowered.proxy.protocol.netty.MinecraftCipherDecoder;
 import com.velocitypowered.proxy.protocol.netty.MinecraftCipherEncoder;
 import com.velocitypowered.proxy.protocol.netty.MinecraftCompressDecoder;
@@ -66,6 +67,7 @@ import io.netty.handler.timeout.ReadTimeoutException;
 import io.netty.util.ReferenceCountUtil;
 import io.papermc.crumple.Crumple;
 import io.papermc.crumple.compression.CrumpleCompressor;
+import io.papermc.crumple.encryption.BatchingCrumpleCipher;
 import io.papermc.crumple.encryption.CrumpleCipher;
 import io.papermc.crumple.encryption.CrumpleCipherFactory;
 import java.net.InetSocketAddress;
@@ -720,7 +722,7 @@ public class MinecraftConnection extends ChannelInboundHandlerAdapter {
     channel.pipeline()
         .addBefore(FRAME_DECODER, CIPHER_DECODER, new MinecraftCipherDecoder(decryptionCipher));
     channel.pipeline()
-        .addBefore(FRAME_ENCODER, CIPHER_ENCODER, new MinecraftCipherEncoder(encryptionCipher));
+        .addBefore(FRAME_ENCODER, CIPHER_ENCODER, cipherEncoder(encryptionCipher));
 
     channel.pipeline().fireUserEventTriggered(VelocityConnectionEvent.ENCRYPTION_ENABLED);
   }
@@ -744,9 +746,17 @@ public class MinecraftConnection extends ChannelInboundHandlerAdapter {
     channel.pipeline()
         .addBefore(FRAME_DECODER, CIPHER_DECODER, new MinecraftCipherDecoder(decryptionCipher));
     channel.pipeline()
-        .addBefore(FRAME_ENCODER, CIPHER_ENCODER, new MinecraftCipherEncoder(encryptionCipher));
+        .addBefore(FRAME_ENCODER, CIPHER_ENCODER, cipherEncoder(encryptionCipher));
 
     channel.pipeline().fireUserEventTriggered(VelocityConnectionEvent.ENCRYPTION_ENABLED);
+  }
+
+  // Batched encryption, when enabled and supported, encrypts every channel on this event loop
+  // in one native call instead of one per channel. Same bytes on the wire either way.
+  private static ChannelHandler cipherEncoder(CrumpleCipher cipher) {
+    return BatchingCipherEncoder.isEnabled() && cipher instanceof BatchingCrumpleCipher bc
+        ? new BatchingCipherEncoder(bc)
+        : new MinecraftCipherEncoder(cipher);
   }
 
   public @Nullable MinecraftConnectionAssociation getAssociation() {

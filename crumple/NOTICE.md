@@ -8,7 +8,9 @@ The libraries in `src/main/resources` come from the published `io.papermc.crumpl
 CI and does not commit them.
 
 Changed: `Crumple.java` tries mccrypt (`<platform>/mccrypt.{so,dylib}`, see `../mccrypt`) before
-crumple's own ciphers. Those three libraries are ours, not crumple's.
+crumple's own ciphers. Those three libraries are ours, not crumple's. `BatchingCrumpleCipher` and
+`CrumpleCipherBatch` are added, and `NativeCrumpleCipher` and `OpenSslCipherImpl` have the methods
+they need.
 
 Left out: the gradle wrapper and settings, CI workflows, publishing, the checkstyle config
 (identical to Velocity's) and the packaged-jar check (`src/nativeTest`,
