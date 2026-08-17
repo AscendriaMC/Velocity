@@ -157,6 +157,9 @@ public final class Crumple {
     @Nullable Path tmpDir = options.temporaryDirectory();
     return List.of(
         Variant.ofNative(when(options, NativeConstraints.LINUX_X86_64),
+            copyAndLoadNative("/linux_x86_64/mccrypt.so", tmpDir), // see mccrypt/
+            "mccrypt (Linux x86_64)", NativeCrumpleCipher.FACTORY),
+        Variant.ofNative(when(options, NativeConstraints.LINUX_X86_64),
             copyAndLoadNative("/linux_x86_64/crumple-cipher-ossl30x.so", tmpDir), // Ubuntu 22.04
             "OpenSSL 3.x.x (Linux x86_64)", NativeCrumpleCipher.FACTORY),
         Variant.ofNative(when(options, NativeConstraints.LINUX_X86_64),
@@ -167,6 +170,9 @@ public final class Crumple {
             "OpenSSL 3.x.x (Linux x86_64, musl)", NativeCrumpleCipher.FACTORY),
 
         Variant.ofNative(when(options, NativeConstraints.LINUX_AARCH64),
+            copyAndLoadNative("/linux_aarch64/mccrypt.so", tmpDir), // see mccrypt/
+            "mccrypt (Linux aarch64)", NativeCrumpleCipher.FACTORY),
+        Variant.ofNative(when(options, NativeConstraints.LINUX_AARCH64),
             copyAndLoadNative("/linux_aarch64/crumple-cipher-ossl30x.so", tmpDir), // Ubuntu 22.04
             "OpenSSL 3.x.x (Linux aarch64)", NativeCrumpleCipher.FACTORY),
         Variant.ofNative(when(options, NativeConstraints.LINUX_AARCH64),
@@ -176,6 +182,9 @@ public final class Crumple {
             copyAndLoadNative("/linux_aarch64/crumple-cipher-ossl30x-musl.so", tmpDir), // Alpine
             "OpenSSL 3.x.x (Linux aarch64, musl)", NativeCrumpleCipher.FACTORY),
 
+        Variant.ofNative(when(options, NativeConstraints.MACOS_AARCH64),
+            copyAndLoadNative("/macos_arm64/mccrypt.dylib", tmpDir), // see mccrypt/
+            "mccrypt (macOS ARM64 / Apple Silicon)", NativeCrumpleCipher.FACTORY),
         Variant.ofNative(when(options, NativeConstraints.MACOS_AARCH64),
             copyAndLoadNative("/macos_arm64/crumple-cipher.dylib", tmpDir),
             "CommonCrypto (macOS ARM64 / Apple Silicon)", NativeCrumpleCipher.FACTORY),
