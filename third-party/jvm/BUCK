@@ -35,19 +35,19 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# com.github.ben-manes.caffeine:caffeine:3.2.4
+# com.github.ben-manes.caffeine:caffeine:3.3.1
 remote_jar(
-    name = "com.github.ben-manes.caffeine__caffeine__3.2.4",
-    url = "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4.jar",
-    sha256 = "9d9d2cfd681fd9272ded3d27c9930db12f89f732345975aa113ebc223bbf1224",
+    name = "com.github.ben-manes.caffeine__caffeine__3.3.1",
+    url = "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.3.1/caffeine-3.3.1.jar",
+    sha256 = "1f916d052a3f8c0c10951f343f043f176ff2d3c2f9e380e15f0be673c5e67c48",
     visibility = ["PUBLIC"],
 )
 
-# com.github.spotbugs:spotbugs-annotations:4.10.3
+# com.github.spotbugs:spotbugs-annotations:4.10.5
 remote_jar(
-    name = "com.github.spotbugs__spotbugs-annotations__4.10.3",
-    url = "https://repo.maven.apache.org/maven2/com/github/spotbugs/spotbugs-annotations/4.10.3/spotbugs-annotations-4.10.3.jar",
-    sha256 = "3fabaf088f8cd10803cc87dba4666cf874bdcd2e07ad154ed3fe403647ce3f2a",
+    name = "com.github.spotbugs__spotbugs-annotations__4.10.5",
+    url = "https://repo.maven.apache.org/maven2/com/github/spotbugs/spotbugs-annotations/4.10.5/spotbugs-annotations-4.10.5.jar",
+    sha256 = "2f28af17ad61a7daad0f3df070198c4a5807d3ffd98a5408f670cd19fc2dce84",
     visibility = ["PUBLIC"],
 )
 
@@ -83,11 +83,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# com.google.code.gson:gson:2.14.0
+# com.google.code.gson:gson:2.15.0
 remote_jar(
-    name = "com.google.code.gson__gson__2.14.0",
-    url = "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar",
-    sha256 = "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f",
+    name = "com.google.code.gson__gson__2.15.0",
+    url = "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar",
+    sha256 = "96d3dd843dc2911de01cdabcd50064cb9e860353102a0a78c96fd833d396fc7d",
     visibility = ["PUBLIC"],
 )
 
@@ -115,19 +115,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# com.google.errorprone:error_prone_annotations:2.47.0
+# com.google.errorprone:error_prone_annotations:2.52.0
 remote_jar(
-    name = "com.google.errorprone__error_prone_annotations__2.47.0",
-    url = "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.47.0/error_prone_annotations-2.47.0.jar",
-    sha256 = "5364bc6f22e72e98195e406a58d3ba1c09ffa11dea0729592cb870dc2de4056d",
-    visibility = ["PUBLIC"],
-)
-
-# com.google.errorprone:error_prone_annotations:2.49.0
-remote_jar(
-    name = "com.google.errorprone__error_prone_annotations__2.49.0",
-    url = "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.49.0/error_prone_annotations-2.49.0.jar",
-    sha256 = "3b1003e51b8ae56fdbd7c71073e81d1683b97e6c4dff5a9151164d59b769d13c",
+    name = "com.google.errorprone__error_prone_annotations__2.52.0",
+    url = "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar",
+    sha256 = "24822b246a2da324006fc5a1c940b1d2cf9cd716e530155c39fea695d5ab01c4",
     visibility = ["PUBLIC"],
 )
 
@@ -171,11 +163,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# com.google.guava:guava:33.6.0-jre
+# com.google.guava:guava:33.8.0-jre
 remote_jar(
-    name = "com.google.guava__guava__33.6.0-jre",
-    url = "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.jar",
-    sha256 = "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3",
+    name = "com.google.guava__guava__33.8.0-jre",
+    url = "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar",
+    sha256 = "97b79ec3f2c0a6313a0c2df51ce1abdf8907e6531803467b81efcaaf99b35161",
     visibility = ["PUBLIC"],
 )
 
@@ -259,11 +251,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# com.velocitypowered:velocity-brigadier:1.0.0-SNAPSHOT
+# com.velocitypowered:velocity-brigadier:1.0.0-20261110.144108-12
 remote_jar(
-    name = "com.velocitypowered__velocity-brigadier__1.0.0-SNAPSHOT",
-    url = "https://repo.papermc.io/repository/maven-public/com/velocitypowered/velocity-brigadier/1.0.0-SNAPSHOT/velocity-brigadier-1.0.0-20210613.082804-10.jar",
-    sha256 = "2d6646ed46d8052fc9f0d504309a0294d08a7c75d534fd84f11db0850cefdcb2",
+    name = "com.velocitypowered__velocity-brigadier__1.0.0-20261110.144108-12",
+    url = "https://repo.papermc.io/repository/maven-public/com/velocitypowered/velocity-brigadier/1.0.0-20261110.144108-12/velocity-brigadier-1.0.0-20261110.144108-12.jar",
+    sha256 = "714f580a42a423b1d2eb844bbb40dec952c48109aa52828542f4eabe5fc57eb7",
     visibility = ["PUBLIC"],
 )
 
@@ -275,203 +267,203 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-buffer:4.2.16.Final
+# io.netty:netty-buffer:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-buffer__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.16.Final/netty-buffer-4.2.16.Final.jar",
-    sha256 = "cc36ae9fbd0b03fe755eb4eb4424ca53b59cfd297d7fd47d49e5b1059beded6c",
+    name = "io.netty__netty-buffer__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.21.Final/netty-buffer-4.2.21.Final.jar",
+    sha256 = "4b3420b8a0e3928838895749af250fac3454b61ec48a95434345f815e7205b09",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-codec-base:4.2.16.Final
+# io.netty:netty-codec-base:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-codec-base__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.16.Final/netty-codec-base-4.2.16.Final.jar",
-    sha256 = "feb410225938d9970de6b624a0c031d079804fa5cc5e1ec6e9298f16db5998a7",
+    name = "io.netty__netty-codec-base__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.21.Final/netty-codec-base-4.2.21.Final.jar",
+    sha256 = "319f70f98ab52c27c3a46c1fd8f0f32746b7bab39bf7e3f126f2c3f2d0ab9b23",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-codec-compression:4.2.16.Final
+# io.netty:netty-codec-compression:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-codec-compression__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-compression/4.2.16.Final/netty-codec-compression-4.2.16.Final.jar",
-    sha256 = "13c8565414dd2115281303ef4ad1f7cc69bd7771d8d12c7d2fb31307dff26d11",
+    name = "io.netty__netty-codec-compression__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-compression/4.2.21.Final/netty-codec-compression-4.2.21.Final.jar",
+    sha256 = "0c2d4fd7e91aa5f15c5d4e91b6f3bfe8881a16f0260c9e82d1383f5453293974",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-codec-haproxy:4.2.16.Final
+# io.netty:netty-codec-haproxy:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-codec-haproxy__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-haproxy/4.2.16.Final/netty-codec-haproxy-4.2.16.Final.jar",
-    sha256 = "bada016d30eb0adcb0703bc5f34391482ed044675d111f830263d6f3e300675d",
+    name = "io.netty__netty-codec-haproxy__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-haproxy/4.2.21.Final/netty-codec-haproxy-4.2.21.Final.jar",
+    sha256 = "be94a2364d4895a6213f8af3796a47c4265dc693999418271467e29267da0669",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-codec-http:4.2.16.Final
+# io.netty:netty-codec-http:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-codec-http__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.2.16.Final/netty-codec-http-4.2.16.Final.jar",
-    sha256 = "0d16f981de8d0d304a2ab1a81f0a674892089fbaa8a583100aebb4a5b00456ec",
+    name = "io.netty__netty-codec-http__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.2.21.Final/netty-codec-http-4.2.21.Final.jar",
+    sha256 = "fb61bba9877867424d20b188dd6cf77bed14e82e1622a19be05d45886f4124ce",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-codec-marshalling:4.2.16.Final
+# io.netty:netty-codec-marshalling:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-codec-marshalling__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-marshalling/4.2.16.Final/netty-codec-marshalling-4.2.16.Final.jar",
-    sha256 = "9691818c6e59a97e454f8381c86dfe840302168d985098a278dca07781efc75e",
+    name = "io.netty__netty-codec-marshalling__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-marshalling/4.2.21.Final/netty-codec-marshalling-4.2.21.Final.jar",
+    sha256 = "3dba42f6f8ba38bce439c01a2d87905843f66522d09db71984a591d8f87c4e58",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-codec-protobuf:4.2.16.Final
+# io.netty:netty-codec-protobuf:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-codec-protobuf__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-protobuf/4.2.16.Final/netty-codec-protobuf-4.2.16.Final.jar",
-    sha256 = "bb66f23ccb543dd842ddda91b6c8e97e222220d2efa5459f6a46a22ade3b2170",
+    name = "io.netty__netty-codec-protobuf__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec-protobuf/4.2.21.Final/netty-codec-protobuf-4.2.21.Final.jar",
+    sha256 = "2cefa67642e09bf7841f022b54d3072e7a8e2a0290e1af8787c147d431ca145d",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-codec:4.2.16.Final
+# io.netty:netty-codec:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-codec__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec/4.2.16.Final/netty-codec-4.2.16.Final.jar",
-    sha256 = "41868bcc428954e707e39a30686ceddc0bd238391d3989d04dfb72d5f0735926",
+    name = "io.netty__netty-codec__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-codec/4.2.21.Final/netty-codec-4.2.21.Final.jar",
+    sha256 = "d6dd04bc52b1d869e19818c96f859888398cc715a5e8a158ae39a3c10d40c148",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-common:4.2.16.Final
+# io.netty:netty-common:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-common__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.16.Final/netty-common-4.2.16.Final.jar",
-    sha256 = "9825ee68a0dc4cd2b53e2f532502401b2211bad9b77e8b04882d9e64487283ff",
+    name = "io.netty__netty-common__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.21.Final/netty-common-4.2.21.Final.jar",
+    sha256 = "7c501587b9496b79cc65822a4cf53b07b5067ebac9533b8484524b94ab182c74",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-handler:4.2.16.Final
+# io.netty:netty-handler:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-handler__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.16.Final/netty-handler-4.2.16.Final.jar",
-    sha256 = "a259ca496da05ac1981f95cd856211f894a328056a6129e9cd70dbbd5df401f7",
+    name = "io.netty__netty-handler__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.21.Final/netty-handler-4.2.21.Final.jar",
+    sha256 = "dc1cf3063224ab6d5468f51ec3a064839e993eb47e324c2de546c79052e5b051",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-resolver:4.2.16.Final
+# io.netty:netty-resolver:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-resolver__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.16.Final/netty-resolver-4.2.16.Final.jar",
-    sha256 = "c9eca6a99036485cf1d186b4a6a595b0a54c53808319ee03924270eae04c32bb",
+    name = "io.netty__netty-resolver__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.21.Final/netty-resolver-4.2.21.Final.jar",
+    sha256 = "3ba53c71a41248f10cd49e27d3d969903f327353c8bf218e378ca902b89c6abd",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-classes-epoll:4.2.16.Final
+# io.netty:netty-transport-classes-epoll:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport-classes-epoll__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-epoll/4.2.16.Final/netty-transport-classes-epoll-4.2.16.Final.jar",
-    sha256 = "9f2b53210db9c8d24e787ed43f3896aaf30d686ed270c7afbb29ab6330c6aa23",
+    name = "io.netty__netty-transport-classes-epoll__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-epoll/4.2.21.Final/netty-transport-classes-epoll-4.2.21.Final.jar",
+    sha256 = "169486d552e0c4ccedc9f9d25b92bd4fe9286ee633859aa6aa70051229c2d1bb",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-classes-io_uring:4.2.16.Final
+# io.netty:netty-transport-classes-io_uring:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport-classes-io_uring__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-io_uring/4.2.16.Final/netty-transport-classes-io_uring-4.2.16.Final.jar",
-    sha256 = "2f0b189834aa2c945b2ef965fed301c9883b45a8c54408e2565724f46510a59e",
+    name = "io.netty__netty-transport-classes-io_uring__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-io_uring/4.2.21.Final/netty-transport-classes-io_uring-4.2.21.Final.jar",
+    sha256 = "7d6d37e75a4830ad9954fc7bc23b65d4f401ad1931bd2d2eacade3ad5645505a",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-classes-kqueue:4.2.16.Final
+# io.netty:netty-transport-classes-kqueue:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport-classes-kqueue__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-kqueue/4.2.16.Final/netty-transport-classes-kqueue-4.2.16.Final.jar",
-    sha256 = "6599b495f69420cb240ab0a1aa60a19a2df3bc72791729170e0993727637a689",
+    name = "io.netty__netty-transport-classes-kqueue__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-kqueue/4.2.21.Final/netty-transport-classes-kqueue-4.2.21.Final.jar",
+    sha256 = "741c6ab4d5c0cbd2fd20328576bf97eb1240afa3cb33a40311bf8b56034fa420",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-epoll:4.2.16.Final
+# io.netty:netty-transport-native-epoll:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport-native-epoll__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final.jar",
-    sha256 = "4e616ae5df3aefee2bbac34cce7290fcaede74593f8cf0a7241d0388fef20e9f",
+    name = "io.netty__netty-transport-native-epoll__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.21.Final/netty-transport-native-epoll-4.2.21.Final.jar",
+    sha256 = "080f37d7587b64c2e58a3572e3fc512aaa1988146f3f0ffb491f21965075c57a",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-epoll:4.2.16.Final:linux-aarch_64
+# io.netty:netty-transport-native-epoll:4.2.21.Final:linux-aarch_64
 remote_jar(
-    name = "io.netty__netty-transport-native-epoll__4.2.16.Final__linux-aarch_64",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final-linux-aarch_64.jar",
-    sha256 = "212cc7d81390e31b580a1fb91b6c8d963b43e762ed072c555e2b09ad4476e928",
+    name = "io.netty__netty-transport-native-epoll__4.2.21.Final__linux-aarch_64",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.21.Final/netty-transport-native-epoll-4.2.21.Final-linux-aarch_64.jar",
+    sha256 = "62f3cb2d4f4e6908802d534bebceb3b0c302da6de4bdd456913849bf41601162",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-epoll:4.2.16.Final:linux-x86_64
+# io.netty:netty-transport-native-epoll:4.2.21.Final:linux-x86_64
 remote_jar(
-    name = "io.netty__netty-transport-native-epoll__4.2.16.Final__linux-x86_64",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final-linux-x86_64.jar",
-    sha256 = "2e00548e731948881d0c73ee79d2ead759254e750929406a1d595484758f0267",
+    name = "io.netty__netty-transport-native-epoll__4.2.21.Final__linux-x86_64",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.21.Final/netty-transport-native-epoll-4.2.21.Final-linux-x86_64.jar",
+    sha256 = "5f445ad7e8c793f6adee57876a71ed1a01d39992a6e9fda8bb2f72ad351599a6",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-io_uring:4.2.16.Final
+# io.netty:netty-transport-native-io_uring:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport-native-io_uring__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.16.Final/netty-transport-native-io_uring-4.2.16.Final.jar",
-    sha256 = "d08cf4df90f17a803475b38861b915cb1c266c7e8bb4563ab51164f85379fed2",
+    name = "io.netty__netty-transport-native-io_uring__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.21.Final/netty-transport-native-io_uring-4.2.21.Final.jar",
+    sha256 = "4bcd15382632a7110d305661ab56c901af2f3c321783e1eb70e543f233b09c5e",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-io_uring:4.2.16.Final:linux-aarch_64
+# io.netty:netty-transport-native-io_uring:4.2.21.Final:linux-aarch_64
 remote_jar(
-    name = "io.netty__netty-transport-native-io_uring__4.2.16.Final__linux-aarch_64",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.16.Final/netty-transport-native-io_uring-4.2.16.Final-linux-aarch_64.jar",
-    sha256 = "4eca317be67a3799e2e12e17a8bb4144128384217da7b72ed1b75fd8687914e9",
+    name = "io.netty__netty-transport-native-io_uring__4.2.21.Final__linux-aarch_64",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.21.Final/netty-transport-native-io_uring-4.2.21.Final-linux-aarch_64.jar",
+    sha256 = "1e44f7b26f47950b119bb0c5be80b8ad96af5fb16cd8dc3eb419c9ef7b47615c",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-io_uring:4.2.16.Final:linux-x86_64
+# io.netty:netty-transport-native-io_uring:4.2.21.Final:linux-x86_64
 remote_jar(
-    name = "io.netty__netty-transport-native-io_uring__4.2.16.Final__linux-x86_64",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.16.Final/netty-transport-native-io_uring-4.2.16.Final-linux-x86_64.jar",
-    sha256 = "9b6c6a6c50f4940401919b6d074e35da5a8c7239f24bd6fc530b6cac9c87ac49",
+    name = "io.netty__netty-transport-native-io_uring__4.2.21.Final__linux-x86_64",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.21.Final/netty-transport-native-io_uring-4.2.21.Final-linux-x86_64.jar",
+    sha256 = "85a0f85f38e5bfa09085ae0b393495159d5f0ed7cbcb92042471ac7f8ec78124",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-kqueue:4.2.16.Final
+# io.netty:netty-transport-native-kqueue:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport-native-kqueue__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.16.Final/netty-transport-native-kqueue-4.2.16.Final.jar",
-    sha256 = "58fb194ead6d5144c63d71fc5c5b00b9857ea3339a7403b71c7954d6809a513c",
+    name = "io.netty__netty-transport-native-kqueue__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.21.Final/netty-transport-native-kqueue-4.2.21.Final.jar",
+    sha256 = "c476d31c20028b2784272f707dc5e1a98e6df0231f4d4c20dfcdef29a5e55c43",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-kqueue:4.2.16.Final:osx-aarch_64
+# io.netty:netty-transport-native-kqueue:4.2.21.Final:osx-aarch_64
 remote_jar(
-    name = "io.netty__netty-transport-native-kqueue__4.2.16.Final__osx-aarch_64",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.16.Final/netty-transport-native-kqueue-4.2.16.Final-osx-aarch_64.jar",
-    sha256 = "796c503f7a80217177bd315f6448263134ee0f9042627d5fd698c760bcf99c8c",
+    name = "io.netty__netty-transport-native-kqueue__4.2.21.Final__osx-aarch_64",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.21.Final/netty-transport-native-kqueue-4.2.21.Final-osx-aarch_64.jar",
+    sha256 = "f0cb8fd86ddc0cdffe70ef40b0ef3002b7378dc051a7cb2b6ef861a9b501ac7f",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-kqueue:4.2.16.Final:osx-x86_64
+# io.netty:netty-transport-native-kqueue:4.2.21.Final:osx-x86_64
 remote_jar(
-    name = "io.netty__netty-transport-native-kqueue__4.2.16.Final__osx-x86_64",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.16.Final/netty-transport-native-kqueue-4.2.16.Final-osx-x86_64.jar",
-    sha256 = "05a09a4ab51f488f0c22f42ccce6c06935afbfac51173fae44170465aa072828",
+    name = "io.netty__netty-transport-native-kqueue__4.2.21.Final__osx-x86_64",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.21.Final/netty-transport-native-kqueue-4.2.21.Final-osx-x86_64.jar",
+    sha256 = "6b8bddad1231f0d3d0f5aaf28d2d20b00f0c5593291acb9028e0b89a41fd79fa",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport-native-unix-common:4.2.16.Final
+# io.netty:netty-transport-native-unix-common:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport-native-unix-common__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.16.Final/netty-transport-native-unix-common-4.2.16.Final.jar",
-    sha256 = "41ca8fe192083d17917be7ddcecded4da4fc1db1d1656d03d0bcb14e2f431155",
+    name = "io.netty__netty-transport-native-unix-common__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.21.Final/netty-transport-native-unix-common-4.2.21.Final.jar",
+    sha256 = "47836e5fffa2e4aca994c5e31f992a12df2511a8be697d9bf104ac8c8df51459",
     visibility = ["PUBLIC"],
 )
 
-# io.netty:netty-transport:4.2.16.Final
+# io.netty:netty-transport:4.2.21.Final
 remote_jar(
-    name = "io.netty__netty-transport__4.2.16.Final",
-    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.16.Final/netty-transport-4.2.16.Final.jar",
-    sha256 = "cfa3f654caff906653385f4b7ddaa539d795b78f5711a622482b17d2b73484c0",
+    name = "io.netty__netty-transport__4.2.21.Final",
+    url = "https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.21.Final/netty-transport-4.2.21.Final.jar",
+    sha256 = "3bfe0b8feba613aba673b97a865073d57b07fd15aef1380800180ea02cf41ce4",
     visibility = ["PUBLIC"],
 )
 
@@ -715,11 +707,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.checkerframework:checker-qual:4.2.1
+# org.checkerframework:checker-qual:4.4.0
 remote_jar(
-    name = "org.checkerframework__checker-qual__4.2.1",
-    url = "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/4.2.1/checker-qual-4.2.1.jar",
-    sha256 = "d0831f48bf587787bd29a0574692a4e2c494acc15112a4396c71b45f553d73c6",
+    name = "org.checkerframework__checker-qual__4.4.0",
+    url = "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/4.4.0/checker-qual-4.4.0.jar",
+    sha256 = "5fcfce0ac50f42b17b7d75023d5afd64211f1bc8ee9a1dea3b4d9e637ae97e9e",
     visibility = ["PUBLIC"],
 )
 
@@ -739,11 +731,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.jline:jline-native:4.3.1
+# org.jline:jline-native:4.7.0
 remote_jar(
-    name = "org.jline__jline-native__4.3.1",
-    url = "https://repo.maven.apache.org/maven2/org/jline/jline-native/4.3.1/jline-native-4.3.1.jar",
-    sha256 = "ff94ab4bccc3c1549444082ce07a2760cbf1ad4dae04e43508597bd802bcb231",
+    name = "org.jline__jline-native__4.7.0",
+    url = "https://repo.maven.apache.org/maven2/org/jline/jline-native/4.7.0/jline-native-4.7.0.jar",
+    sha256 = "f35161aee9b9e2e3fa54b7ea2eec4a5cb0daca8ae45c3953783c4079be2a6995",
     visibility = ["PUBLIC"],
 )
 
@@ -755,11 +747,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.jline:jline-terminal-jni:4.3.1
+# org.jline:jline-terminal-ffm:4.7.0
 remote_jar(
-    name = "org.jline__jline-terminal-jni__4.3.1",
-    url = "https://repo.maven.apache.org/maven2/org/jline/jline-terminal-jni/4.3.1/jline-terminal-jni-4.3.1.jar",
-    sha256 = "1c4873798f36412827087013e424199bced29da7c8421f3850cfe7f31f274c1c",
+    name = "org.jline__jline-terminal-ffm__4.7.0",
+    url = "https://repo.maven.apache.org/maven2/org/jline/jline-terminal-ffm/4.7.0/jline-terminal-ffm-4.7.0.jar",
+    sha256 = "c1837db2669c6facfec4b690b64f9b808bf030fac4a634fdf8dea6943518a662",
     visibility = ["PUBLIC"],
 )
 
@@ -771,19 +763,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.jline:jline-terminal:4.3.1
+# org.jline:jline-terminal:4.7.0
 remote_jar(
-    name = "org.jline__jline-terminal__4.3.1",
-    url = "https://repo.maven.apache.org/maven2/org/jline/jline-terminal/4.3.1/jline-terminal-4.3.1.jar",
-    sha256 = "272927363471fdbf2f38710befbfe866acc1ed3472062a8ced02b16686f27bcc",
-    visibility = ["PUBLIC"],
-)
-
-# org.jspecify:jspecify:1.0.0
-remote_jar(
-    name = "org.jspecify__jspecify__1.0.0",
-    url = "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
-    sha256 = "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+    name = "org.jline__jline-terminal__4.7.0",
+    url = "https://repo.maven.apache.org/maven2/org/jline/jline-terminal/4.7.0/jline-terminal-4.7.0.jar",
+    sha256 = "cf34218c7659b6032782ee8f2413cbb2585b58ba2683dad22b91586555ef8fe2",
     visibility = ["PUBLIC"],
 )
 
@@ -795,75 +779,75 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.junit.jupiter:junit-jupiter-api:6.1.2
+# org.junit.jupiter:junit-jupiter-api:6.1.3
 remote_jar(
-    name = "org.junit.jupiter__junit-jupiter-api__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.1.2/junit-jupiter-api-6.1.2.jar",
-    sha256 = "e60794b7d94e03c4bca1c0833cfca18762da5eaac0a61b16281cbbb708103e4c",
+    name = "org.junit.jupiter__junit-jupiter-api__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.1.3/junit-jupiter-api-6.1.3.jar",
+    sha256 = "555d6cf20fa1710884dd01b86cc5785397ba73e21ada2d4b784f5f1a14dcafc4",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.jupiter:junit-jupiter-engine:6.1.2
+# org.junit.jupiter:junit-jupiter-engine:6.1.3
 remote_jar(
-    name = "org.junit.jupiter__junit-jupiter-engine__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/6.1.2/junit-jupiter-engine-6.1.2.jar",
-    sha256 = "57227ce289ed84ab205136997d2e5117f6cc695a16b7e235d59f70cdf33c3d7a",
+    name = "org.junit.jupiter__junit-jupiter-engine__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/6.1.3/junit-jupiter-engine-6.1.3.jar",
+    sha256 = "414559e78bbfa3bdb2eab009ac3ab1e22369ac31117c270a0bd666da115c5c6c",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.jupiter:junit-jupiter-params:6.1.2
+# org.junit.jupiter:junit-jupiter-params:6.1.3
 remote_jar(
-    name = "org.junit.jupiter__junit-jupiter-params__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/6.1.2/junit-jupiter-params-6.1.2.jar",
-    sha256 = "c1ed2164f6ba388518757b38f219dbe350ac098afcd126cbcbd6256fb99666ae",
+    name = "org.junit.jupiter__junit-jupiter-params__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/6.1.3/junit-jupiter-params-6.1.3.jar",
+    sha256 = "05c51cedba2c06a9770707391e006cee825876937dea580b94a265ce145d4939",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.jupiter:junit-jupiter:6.1.2
+# org.junit.jupiter:junit-jupiter:6.1.3
 remote_jar(
-    name = "org.junit.jupiter__junit-jupiter__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter/6.1.2/junit-jupiter-6.1.2.jar",
-    sha256 = "2a7877196573a1d32fa726313deffdde2e90cca764647e605093020b08973616",
+    name = "org.junit.jupiter__junit-jupiter__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter/6.1.3/junit-jupiter-6.1.3.jar",
+    sha256 = "6b0a14075c74221de53047e363860b7d19fce802bebc152df2c35c4089c6c379",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.platform:junit-platform-commons:6.1.2
+# org.junit.platform:junit-platform-commons:6.1.3
 remote_jar(
-    name = "org.junit.platform__junit-platform-commons__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/6.1.2/junit-platform-commons-6.1.2.jar",
-    sha256 = "204894c039d321743ee11e7d1dc8360170d7c64391fbea1211178a645c33a92a",
+    name = "org.junit.platform__junit-platform-commons__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/6.1.3/junit-platform-commons-6.1.3.jar",
+    sha256 = "a4774ae923c109544034aeae7c762cf017fbcdd1342403ba90e0921984b608c3",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.platform:junit-platform-console:6.1.2
+# org.junit.platform:junit-platform-console:6.1.3
 remote_jar(
-    name = "org.junit.platform__junit-platform-console__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-console/6.1.2/junit-platform-console-6.1.2.jar",
-    sha256 = "5735a840f9b679296a8fcd7b54185ca903a29503fd8952df63bba0f27307f427",
+    name = "org.junit.platform__junit-platform-console__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-console/6.1.3/junit-platform-console-6.1.3.jar",
+    sha256 = "913554ad65b9420936822889a7268a6793a942e5f77ad8b653b8ec05068fa3be",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.platform:junit-platform-engine:6.1.2
+# org.junit.platform:junit-platform-engine:6.1.3
 remote_jar(
-    name = "org.junit.platform__junit-platform-engine__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/6.1.2/junit-platform-engine-6.1.2.jar",
-    sha256 = "484e90828846ad6b88efe226b6fe014a75941b32b226e914d9a7758802f46f91",
+    name = "org.junit.platform__junit-platform-engine__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/6.1.3/junit-platform-engine-6.1.3.jar",
+    sha256 = "21ad7ad3a35beda16387979317be1833a72a71d812f9a66ee4b9a7bafb56334c",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.platform:junit-platform-launcher:6.1.2
+# org.junit.platform:junit-platform-launcher:6.1.3
 remote_jar(
-    name = "org.junit.platform__junit-platform-launcher__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.1.2/junit-platform-launcher-6.1.2.jar",
-    sha256 = "858197212c1b2acc257c9eec9b450a31923c61c1bc61e66acf0057d57bbe577a",
+    name = "org.junit.platform__junit-platform-launcher__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.1.3/junit-platform-launcher-6.1.3.jar",
+    sha256 = "1dec64b1fc0b7c47a11302aa5b4d37d8160c041b396e27067709ce775601a7b6",
     visibility = ["PUBLIC"],
 )
 
-# org.junit.platform:junit-platform-reporting:6.1.2
+# org.junit.platform:junit-platform-reporting:6.1.3
 remote_jar(
-    name = "org.junit.platform__junit-platform-reporting__6.1.2",
-    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-reporting/6.1.2/junit-platform-reporting-6.1.2.jar",
-    sha256 = "61706512382e1d71a2e425246e4380076c908b4698bbe09148061bdc2b34e24a",
+    name = "org.junit.platform__junit-platform-reporting__6.1.3",
+    url = "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-reporting/6.1.3/junit-platform-reporting-6.1.3.jar",
+    sha256 = "d584a16cd87da5609af5e35428ed4f40b192681a2487dc59d02ecb62f6c417c2",
     visibility = ["PUBLIC"],
 )
 
@@ -875,11 +859,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.mockito:mockito-core:5.23.0
+# org.mockito:mockito-core:5.24.0
 remote_jar(
-    name = "org.mockito__mockito-core__5.23.0",
-    url = "https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.23.0/mockito-core-5.23.0.jar",
-    sha256 = "ae295bebd5d11fab97ab297815dc7617188b86003cbce3dfd5c0d5c3a6cc4a0c",
+    name = "org.mockito__mockito-core__5.24.0",
+    url = "https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.24.0/mockito-core-5.24.0.jar",
+    sha256 = "97a1f835ad84075255aa37809e4379eff541273c02c6201cbad49bd5950932cd",
     visibility = ["PUBLIC"],
 )
 
@@ -939,19 +923,19 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.ow2.asm:asm:9.10.1
+# org.ow2.asm:asm:9.11.1
 remote_jar(
-    name = "org.ow2.asm__asm__9.10.1",
-    url = "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
-    sha256 = "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+    name = "org.ow2.asm__asm__9.11.1",
+    url = "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar",
+    sha256 = "ae4e6e10d59d0a1500317764b21881ad883f8550e33c66e6142f7032c6fb566c",
     visibility = ["PUBLIC"],
 )
 
-# org.slf4j:slf4j-api:2.0.18
+# org.slf4j:slf4j-api:2.0.20
 remote_jar(
-    name = "org.slf4j__slf4j-api__2.0.18",
-    url = "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.jar",
-    sha256 = "44508fd1576500688c790b190acdd16fec4f8c79a3e0b900afd70503cf055f55",
+    name = "org.slf4j__slf4j-api__2.0.20",
+    url = "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar",
+    sha256 = "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439",
     visibility = ["PUBLIC"],
 )
 
@@ -1027,11 +1011,11 @@ remote_jar(
     visibility = ["PUBLIC"],
 )
 
-# org.yaml:snakeyaml:2.6
+# org.yaml:snakeyaml:2.7
 remote_jar(
-    name = "org.yaml__snakeyaml__2.6",
-    url = "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.6/snakeyaml-2.6.jar",
-    sha256 = "c8f7a98e7394adda02f6317249710e4d1b4c7a25aa8c7eace0c2eea52eb8bf85",
+    name = "org.yaml__snakeyaml__2.7",
+    url = "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.7/snakeyaml-2.7.jar",
+    sha256 = "2e194eba45a67dee19a4e272f4a04b18de8054e9f598b094382f6dae0b0e4b5e",
     visibility = ["PUBLIC"],
 )
 
