@@ -254,7 +254,7 @@ remote_jar(
 # com.velocitypowered:velocity-brigadier:1.0.0-20261110.144108-12
 remote_jar(
     name = "com.velocitypowered__velocity-brigadier__1.0.0-20261110.144108-12",
-    url = "https://repo.papermc.io/repository/maven-public/com/velocitypowered/velocity-brigadier/1.0.0-20261110.144108-12/velocity-brigadier-1.0.0-20261110.144108-12.jar",
+    url = "https://repo.papermc.io/repository/maven-public/com/velocitypowered/velocity-brigadier/1.0.0-SNAPSHOT/velocity-brigadier-1.0.0-20261110.144108-12.jar",
     sha256 = "714f580a42a423b1d2eb844bbb40dec952c48109aa52828542f4eabe5fc57eb7",
     visibility = ["PUBLIC"],
 )

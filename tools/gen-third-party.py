@@ -67,7 +67,10 @@ def main(deps_dir, out_dir):
                 repo = node.get("repository")
                 if repo not in REPOS:
                     sys.exit(f"{project}/{conf}: {a['component']} resolved from unknown repository {repo!r}")
-                url = REPOS[repo] + f"{group.replace('.', '/')}/{module}/{version}/{remote_name}"
+                # A timestamped snapshot pinned as the version (1.0.0-20261110.144108-12) lives
+                # in its -SNAPSHOT directory, like a SNAPSHOT that resolved to that timestamp.
+                directory = re.sub(r"-\d{8}\.\d{6}-\d+$", "-SNAPSHOT", version)
+                url = REPOS[repo] + f"{group.replace('.', '/')}/{module}/{directory}/{remote_name}"
                 name = target_name(group, module, version, classifier)
                 coordinate = f"{group}:{module}:{version}" + (f":{classifier}" if classifier else "")
                 prev = jars.get(name)
