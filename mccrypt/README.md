@@ -158,7 +158,7 @@ single dependency (`jni-sys`, types only).
 
 ```sh
 ./build-native.sh        # host
-./build-native.sh all    # host + Linux x86_64/aarch64 via cargo-zigbuild
+./build-native.sh all    # host + Linux x86_64/aarch64, zig as the linker
 ```
 
 Linux artifacts are cross-built against glibc 2.17 (the produced `.so` needs no
