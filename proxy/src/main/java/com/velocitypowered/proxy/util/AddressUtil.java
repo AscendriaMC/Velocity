@@ -19,6 +19,7 @@ package com.velocitypowered.proxy.util;
 
 import com.google.common.base.Preconditions;
 import com.google.common.net.InetAddresses;
+import com.velocitypowered.proxy.network.VsockBackend;
 import java.net.InetAddress;
 import java.net.InetSocketAddress;
 import java.net.URI;
@@ -43,6 +44,9 @@ public final class AddressUtil {
    */
   public static InetSocketAddress parseAddress(String ip) {
     Preconditions.checkNotNull(ip, "ip");
+    if (ip.startsWith(VsockBackend.PREFIX)) {
+      return VsockBackend.parse(ip);
+    }
     URI uri = URI.create("tcp://" + ip);
     if (uri.getHost() == null) {
       throw new IllegalStateException("Invalid hostname/IP " + ip);

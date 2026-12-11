@@ -72,6 +72,7 @@ import com.velocitypowered.proxy.util.ratelimit.Ratelimiters;
 import edu.umd.cs.findbugs.annotations.SuppressFBWarnings;
 import io.netty.bootstrap.Bootstrap;
 import io.netty.channel.Channel;
+import io.netty.channel.ChannelFuture;
 import io.netty.channel.ChannelInitializer;
 import io.netty.channel.EventLoopGroup;
 import io.papermc.crumple.Crumple;
@@ -475,6 +476,10 @@ public class VelocityServer implements ProxyServer, ForwardingAudience {
 
   public Bootstrap createBootstrap(@Nullable EventLoopGroup group) {
     return this.cm.createWorker(group);
+  }
+
+  public ChannelFuture connectBackend(Bootstrap bootstrap, InetSocketAddress address) {
+    return this.cm.connectBackend(bootstrap, address);
   }
 
   public ChannelInitializer<Channel> getBackendChannelInitializer() {

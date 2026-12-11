@@ -213,6 +213,24 @@ public final class ConnectionManager {
   }
 
   /**
+   * Connects a backend bootstrap to {@code address}, which may be a vsock backend
+   * ({@link VsockBackend}).
+   *
+   * @param bootstrap a bootstrap from {@link #createWorker}, with its handler set
+   * @param address the backend's address
+   * @return the connect future
+   */
+  public ChannelFuture connectBackend(Bootstrap bootstrap, InetSocketAddress address) {
+    if (!VsockBackend.isVsock(address)) {
+      return bootstrap.connect(address);
+    }
+    if (this.transportType.domainSocketChannelFactory == null) {
+      throw new IllegalStateException("vsock backends need a native transport, not " + this.transportType);
+    }
+    return VsockBackend.connect(bootstrap, this.transportType.domainSocketChannelFactory, address);
+  }
+
+  /**
    * Closes the specified {@code oldBind} endpoint.
    *
    * @param oldBind the endpoint to close
